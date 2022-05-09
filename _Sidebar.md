@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
+* [Ideas & Concept](https://github.com/CYHvA/BE/wiki/concept)
 * [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
 * [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
