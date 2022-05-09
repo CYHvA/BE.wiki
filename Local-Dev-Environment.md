@@ -1,5 +1,3 @@
-# Local Dev Environment
-
 Write about your local development set-up.
 
 
