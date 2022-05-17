@@ -12,3 +12,4 @@ Methods that can be used for research:
 * ### When I look for specific artists I want to filter specifically so I can work with specific artists.
 * When I want to see their new projects I want to follow their work so I can stay updated with their projects.
 
+I think the highlighted jobstory is the most realistic choice as a beginner can make. I have zero experience with programming in Node JS so I think I am capable of making a "filter feature" for this project. I also looked at features like profile based feature or a liking system.
