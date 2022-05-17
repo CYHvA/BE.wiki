@@ -2,9 +2,9 @@
 * [Ideas & Concept](https://github.com/CYHvA/BE/wiki/concept)
 * [Target Audience](https://github.com/CYHvA/BE/wiki/audience)
 * [Job Stories](https://github.com/CYHvA/BE/wiki/story)
-* [Requirements](https://github.com/CYHvA/BE/requirements)
+* [Requirements](https://github.com/CYHvA/BE/wiki/requirements)
 * [Design & Styling](https://github.com/CYHvA/BE/wiki/design)
-* [Interface](https://github.com/cCYHvA/BE/interface)
+* [Interface](https://github.com/cCYHvA/BE/wiki/interface)
 
 ## Configuration
 * [Version Control](https://github.com/CYHvA/BE/wiki/git)
@@ -15,7 +15,7 @@
 ## Server-side
 * [Templating engine](https://github.com/CYHvA/BE/wiki/templating)
 * [Application structure](https://github.com/CYHvA/BE/wiki/structure)
-* [Database structure](https://github.com/CYHvA/BE2/wiki/database)
+* [Database structure](https://github.com/CYHvA/BE/wiki/database)
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/CYHvA/BE/wiki/enhancement)
@@ -25,4 +25,4 @@
 ## Meta 
 * [Feedback](https://github.com/CYHvA/BE/wiki/feedback)
 * [Process](https://github.com/CYHvA/BE/wiki/process)
-* [Resources](https://github.com/CYHvA/BE2/wiki/resources)
+* [Resources](https://github.com/CYHvA/BE/wiki/resources)
