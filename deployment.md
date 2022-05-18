@@ -2,6 +2,11 @@
 
 Write about what deployment services you researched and how you deployed your web application.
 
-* What deployment services did you look at how did you decide what deployment service to use?
-* What did you need to set-up or configurate to get your web app up and running?
-* What errors / problems did you encouter when deploying?
+## What deployment services did you look at how did you decide what deployment service to use?
+I looked at Heroku and DigitalOcean and Heroku is a more friendly platform for beginners and it's easier to navigate with their GUI. DigitalOcean is a more advanced platform and is only navigatable through their CLI. 
+
+## What did you need to set-up or configurate to get your web app up and running?
+With Heroku you can simply just connect your GitHub repo with a single button. So the changes that you push to GitHub will be detected by Heroku within several minutes. It will synchronize with the repo automatically. 
+
+## What errors / problems did you encouter when deploying?
+Unfortunately the set-up with Heroku and GitHub wasn't possible anymore with a single button. So I had to find a way around to by-pass the error (the error was caused by a databreach on the Heroku's server-side so the feature is broken at the moment.) So I had to install Heroku npm files on my local server and made a connection to their service and my GitHub repo. It is still a sleight work way around since I have to push the local file to GitHub and also push the file to Heroku. The synchronization feature doesn't work at the moment with CLI.
