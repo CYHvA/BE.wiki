@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/CYHvA/BE/wiki/story)
 * [Requirements](https://github.com/CYHvA/BE/wiki/requirements)
 * [Design & Styling](https://github.com/CYHvA/BE/wiki/design)
-* [Interface](https://github.com/cCYHvA/BE/wiki/interface)
+* [Interface](https://github.com/CYHvA/BE/wiki/interface)
 
 ## Configuration
 * [Version Control](https://github.com/CYHvA/BE/wiki/git)
