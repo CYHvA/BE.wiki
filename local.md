@@ -11,6 +11,8 @@ __What code editor do you use and why? Tried any different editor?__
 __What themes and fonts are you using and why?__
 
 * I've installed "Material Icons" to have a better overview of which files I have in my current workspace instead of a universal folder or file. I also got "One Dark Pro", I personally just like a flat design. 
+<img width="1159" alt="Screenshot 2022-06-02 at 5 09 00 PM" src="https://user-images.githubusercontent.com/94470249/171661272-5adfe551-9c47-4bd1-ad5e-64420b86a01d.png">
+<img width="252" alt="Screenshot 2022-06-02 at 5 09 59 PM" src="https://user-images.githubusercontent.com/94470249/171661398-6b76ebb0-4571-478e-a9ef-9a5f18219fe9.png">
 
 
 __Do you use any specific extensions that you find handy?__
