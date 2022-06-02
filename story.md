@@ -1,5 +1,6 @@
-## My job stories
-* ###When I look for musicians to work with I want to showcase my music so I can collaborate.
+# My job stories
+
+* ## When I look for musicians to work with I want to showcase my music so I can collaborate.
 * When I want to communicate with others I want to have a private conversation so I can ask questions.
 * When I like someone’s music I want to know if they are interested so I can work with someone that also likes my music.
 * When I look for specific artists I want to filter specifically so I can work with specific artists.
