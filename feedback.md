@@ -1,3 +1,3 @@
 # Feedback
 
-This page can be used to document feedback your received from teachers or students.
+I haven't received or looked for feedback since I started making this concept after all the given lessons.
