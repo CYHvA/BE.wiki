@@ -1,4 +1,4 @@
 # Interface
 
-I create several wireframes to visualize the concept better. 
+I reused the wireframing and routing from a previous assignment I made beforehand. 
 
