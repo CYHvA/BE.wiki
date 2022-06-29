@@ -191,9 +191,16 @@ With this code I simply fetch data from ```fetch('https://place.dog/200/200')```
 thumb.innerHTML = `<img src="${data.url}"/>`
 ```
 
+## What trouble did I had with the API's ?
+
+I had certain issues with the API's, like realizing that a lot of modern third-party API's are already converted to ```.json```, so by converting ```.json``` to a ```.json``` with ```.then( data => .json())``` it will create an error. It gives a error like ```Unexpected token in JSON at position 0``` with a ```console.log(data)```. After watching several video's I translated the ```.json``` file and watched it via Network tab within the Inspector. There you can read the .json file in text, depending which language it is. But it had all foreign characters and nothing was readable. So I thought to myself, "Maybe it's already a .json file" and removed the conversion line and it worked. 
+
+I also had trouble with the third-party API, it used to render only once in the first section. So I had to re-write and rethink the logic behind the whole process. So by thinking it out loud, it seems to help me with resolving the logical issues. 
+
 Sources I used:
 * [https://youtu.be/aUjBvuUdkhg](https://youtu.be/aUjBvuUdkhg)
 * [https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
 * [https://www.youtube.com/watch?v=7f2HNadULOs](https://www.youtube.com/watch?v=7f2HNadULOs)
 * [https://youtu.be/2IbRtjez6ag](https://youtu.be/2IbRtjez6ag)
 * [https://youtu.be/0t0R8x0wVe8](https://youtu.be/0t0R8x0wVe8)
+* [https://youtu.be/cuEtnrL9-H0](https://youtu.be/cuEtnrL9-H0)
