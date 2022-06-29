@@ -192,4 +192,8 @@ thumb.innerHTML = `<img src="${data.url}"/>`
 ```
 
 Sources I used:
-
+* [https://youtu.be/aUjBvuUdkhg](https://youtu.be/aUjBvuUdkhg)
+* [https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
+* [https://www.youtube.com/watch?v=7f2HNadULOs](https://www.youtube.com/watch?v=7f2HNadULOs)
+* [https://youtu.be/2IbRtjez6ag](https://youtu.be/2IbRtjez6ag)
+* [https://youtu.be/0t0R8x0wVe8](https://youtu.be/0t0R8x0wVe8)
