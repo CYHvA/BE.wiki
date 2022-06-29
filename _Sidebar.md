@@ -19,7 +19,7 @@
 
 ## Client-side
 * [API's research](https://github.com/CYHvA/BE/wiki/api)
-* [Progressive Enhancement](https://github.com/CYHvA/BE/wiki/progressive-enhancement)
+* [Progressive Enhancement](https://github.com/CYHvA/BE/wiki/enhancement)
 
 ## Meta 
 * [Feedback](https://github.com/CYHvA/BE/wiki/feedback)
