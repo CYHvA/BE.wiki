@@ -123,3 +123,70 @@ As the last part, all the items start with ```.hidden``` to hide all items, when
   //Voeg vervolgens ".hidden" class toe
   block.classList.add("hidden");
 ```
+
+## But how did I use a third-party API ?
+
+The first part is similar as the web API, starting with making a new ```.js``` file to add the third-party API to the website. I first wanted to use an API that has something related with the initial concept, but I couldn't think about any progressive enhancement as a solution so I picked [Place Dog](https://place.dog/) as my third-party API to imitate as an album cover. This API is a simple API that randomize a picture of a dog as ```.json```. I wrote this following code: 
+
+```js
+const blocks = document.querySelectorAll('section.blocks')
+
+// Voor elke section binnen class block
+blocks.forEach(section => {
+  //Aanwijzen van de 1e foto en die weghalen
+  const image = section.children[0];
+  image.remove();
+
+  //Omdat de eerste foto is verwijdered, is de telling weer op 0 en word de API geplaatst
+  const thumb = section.children[0];
+
+  fetch('https://place.dog/200/200')
+
+  // Deze API hoeft niet omgezet te worden naar een .json omdat het al een .json API is
+  // De "thumbNail" vullen met de "data"(API) en geef ik de URL mee
+  .then( data => {
+    thumb.innerHTML = `<img src="${data.url}"/>`
+  })
+
+  // Hiermee catch ik de error op als er een error is.
+  .catch( error => console.error(`Error fetching message: ${error.message}`)
+  );
+});
+```
+I first had it working on a single object, the API only generate one url as picture and doesn't have an array with different url's I can choose from. So my solution goes as following: 
+
+```js
+const blocks = document.querySelectorAll('section.blocks')
+
+// Voor elke section binnen class block
+blocks.forEach(section => {
+```
+
+With the first line, I simple called a ```document.querySelectorAll``` to target ```section.blocks```. After I targetted the object I wrote a ```forEach``` loop to apply a picture in every single object. For the "progressive enhancement" part I made wrote this following lines:
+```js
+ //Aanwijzen van de 1e foto en die weghalen
+  const image = section.children[0];
+  image.remove();
+
+  //Omdat de eerste foto is verwijdered, is de telling weer op 0 en word de API geplaatst
+  const thumb = section.children[0];
+```
+
+Whenever Javascript is running it will remove the default image and replaces it with the API image afterwards: 
+```js
+fetch('https://place.dog/200/200')
+
+  // Deze API hoeft niet omgezet te worden naar een .json omdat het al een .json API is
+  // De "thumbNail" vullen met de "data"(API) en geef ik de URL mee
+  .then( data => {
+    thumb.innerHTML = `<img src="${data.url}"/>`
+  })
+
+  // Hiermee catch ik de error op als er een error is.
+  .catch( error => console.error(`Error fetching message: ${error.message}`)
+  );
+```
+With this code I simply fetch data from ```fetch('https://place.dog/200/200')``` and push the data to ```data``` with ```.then( => data``` and using ```thumb.innerHTML``` to manipulate the HTML by inserting a link fetched from the API. The ```data.url``` is used by the provided data scheme from the API.
+```js
+thumb.innerHTML = `<img src="${data.url}"/>`
+```
