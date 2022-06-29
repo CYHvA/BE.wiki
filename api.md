@@ -190,3 +190,6 @@ With this code I simply fetch data from ```fetch('https://place.dog/200/200')```
 ```js
 thumb.innerHTML = `<img src="${data.url}"/>`
 ```
+
+Sources I used:
+
