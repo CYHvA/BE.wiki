@@ -18,7 +18,6 @@
 * [Database structure](https://github.com/CYHvA/BE/wiki/database)
 
 ## Client-side
-* [Progressive Enhancement](https://github.com/CYHvA/BE/wiki/enhancement)
 * [API's research](https://github.com/CYHvA/BE/wiki/api)
 * [Client-side Component](https://github.com/CYHvA/BE/wiki/component)
 
